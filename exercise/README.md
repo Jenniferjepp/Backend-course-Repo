@@ -33,7 +33,7 @@ Named after the week and in the order to do them: `1-10`, `1-20` ... is week 1. 
 - [4-20 Filters in SQL: a WHERE built from the query string](4-20-filters.md), *optional*, for VG
 - [4-30 Web pages from the database: the films with EJS](4-30-ejs-db.md), *optional*
 - [4-40 The film project: one directory, as in Assignment 1](4-40-film-project.md), *optional*
-- [4-50 Tests for the film project: the model, a route, and a test first](4-50-film-tests.md), *optional*, for VG
+- [4-50 Tests for the film project: the model, a route, and a test first](4-50-film-tests.md), *optional*
 
 ## Assignments
 

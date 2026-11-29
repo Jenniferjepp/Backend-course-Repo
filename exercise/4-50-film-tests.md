@@ -1,6 +1,6 @@
-# 4-50 Tests for the film project: the model, a route, and a test first (optional, for VG)
+# 4-50 Tests for the film project: the model, a route, and a test first (optional)
 
-*Optional, for VG.* The film project of 4-40 gets its first tests: one file for the model, against the database, and
+*Optional.* The film project of 4-40 gets its first tests: one file for the model, against the database, and
 one for the routes, over HTTP. Then you write a test before the code it tests. This exercise shows the way, with a
 few tests; it does not test everything. Go on with more tests on your own, or take the idea into Assignment 1.
 
