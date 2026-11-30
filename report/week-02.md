@@ -25,4 +25,6 @@ Ok, I feel like that helped a lot and I understand better what Express does behi
 I just finished exercise 2-20 and I recognised many things such as the route parameters and query string from when I was working on a school-project where Deno was used to create an API. The router and the middlewear was new. 
 I came across some formatting problems when doing the npm run check, because I forgot that I was supposed to follow the designated formatting. But I learned that with Prettier I could fix them.
 
+It is the end of week 2. Overall I feel a little bit overwhelmed, there was a lot of new things to learn and a lot of code that I feel like I dont know enough about what it actually does, I understand that everything is needed in the code but I would not be able to write it all myself. The last excersise 2-50 was a good practice since I could not look at any solutions, so I had to think much more and try different ways of writing the code. But I did have to get a lot of help from AI since I got stuck a lot of times. Now afterwards I feel like I understand more in which file I should write which code, but I think that the many files is confusing me. I think I need to process all of the new things to be able to understand it all better.
+
 pictures go in report/img/. -->
