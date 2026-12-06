@@ -56,7 +56,6 @@ test('getTasksAsJson returns the list as JSON, numbered from 1', () => {
   assert.deepEqual(JSON.parse(getTasksAsJson()), [{ number: 1, task: 'Eat batatas bravas' }])
 })
 
-
 test('getTaskList gives an empty array for an empty list', () => {
   assert.deepEqual(getTaskList(), [])
 })

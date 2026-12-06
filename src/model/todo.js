@@ -44,7 +44,6 @@ export function getTasksAsJson() {
   return JSON.stringify(list, null, 2)
 }
 
-
 export function getTaskList() {
   // 1. Return all tasks as an array of objects { id, task }, where id is the number of the task (1, 2, 3 ...)
   const list = []
